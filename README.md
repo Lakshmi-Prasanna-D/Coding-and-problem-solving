@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/0856-score-of-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
+| [3894-traffic-signal-color](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/0067-add-binary) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Lakshmi-Prasanna-D/Coding-and-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
